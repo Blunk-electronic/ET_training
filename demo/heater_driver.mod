@@ -1,5 +1,5 @@
 -- SYSTEM ET module
--- date 2026-05-16T11:27:16
+-- date 2026-11-30T07:55:01
 -- ====================================================================================================
 
 [META BEGIN]
@@ -164,7 +164,7 @@
 			[LINE END]
 			[VIA BEGIN]
 				category THROUGH
-				position x  18.0000 y  7.0000
+				position x  18.0000 y  7.0000 rotation  0.0000000
 				diameter  0.6000
 				restring_outer  0.3500
 				restring_inner  0.3000
@@ -475,16 +475,46 @@
 			[LINE END]
 			[VIA BEGIN]
 				category THROUGH
-				position x  5.0000 y  14.0000
+				position x  5.0000 y  14.0000 rotation  0.0000000
 				diameter  0.6000
 				restring_outer  0.3500
 				restring_inner  0.3000
 			[VIA END]
 			[VIA BEGIN]
 				category THROUGH
-				position x  29.0000 y  17.0000
+				position x  29.0000 y  17.0000 rotation  0.0000000
 				diameter  0.3000
 				restring_outer  0.3500
+				restring_inner  0.3000
+			[VIA END]
+			[VIA BEGIN]
+				category THROUGH
+				position x  2.0000 y  2.0000 rotation  0.0000000
+				diameter  0.6000
+				restring_outer  0.3500
+				restring_inner  0.3000
+			[VIA END]
+			[VIA BEGIN]
+				category BLIND_DRILLED_FROM_TOP
+				position x  4.0000 y  2.0000 rotation  0.0000000
+				diameter  0.6000
+				restring_outer  0.3500
+				destination 2
+				restring_inner  0.3000
+			[VIA END]
+			[VIA BEGIN]
+				category BLIND_DRILLED_FROM_BOTTOM
+				position x  6.0000 y  2.0000 rotation  0.0000000
+				diameter  0.6000
+				restring_outer  0.3500
+				destination 3
+				restring_inner  0.3000
+			[VIA END]
+			[VIA BEGIN]
+				category BURIED
+				position x  8.0000 y  2.0000 rotation  0.0000000
+				diameter  0.6000
+				layers 2 3
 				restring_inner  0.3000
 			[VIA END]
 			[ZONE BEGIN]
@@ -2915,6 +2945,6 @@
 ----------------------------------------------------------------------------------------------------
 
 -- ====================================================================================================
--- date 2026-05-16T11:27:16
+-- date 2026-11-30T07:55:01
 -- module file end
 
