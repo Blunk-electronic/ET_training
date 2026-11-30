@@ -1,5 +1,5 @@
 -- SYSTEM ET module
--- date 2026-11-30T07:55:01
+-- date 2026-11-30T12:03:05
 -- ====================================================================================================
 
 [META BEGIN]
@@ -1200,7 +1200,7 @@
 	[DEVICE BEGIN]
 		name C1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/capacitors/C_pol.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/capacitors/C_pol.dev
 		value 10u
 		variant S_1206
 		partcode C_PAC_S_1206_VAL_10u
@@ -1262,7 +1262,7 @@
 	[DEVICE BEGIN]
 		name C2
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/capacitors/C.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/capacitors/C.dev
 		value 100n
 		variant S_0805
 		partcode C_PAC_S_0805_VAL_100n
@@ -1324,7 +1324,7 @@
 	[DEVICE BEGIN]
 		name IC1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/active/logic/7400_ext.dev
+		model $HOME/git/BEL/ET_component_library/devices/active/logic/7400_ext.dev
 		value 7400
 		variant D
 		partcode IC_PAC_S_SO14_VAL_7400
@@ -1442,7 +1442,7 @@
 	[DEVICE BEGIN]
 		name LED1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/active/opto/led-single.dev
+		model $HOME/git/BEL/ET_component_library/devices/active/opto/led-single.dev
 		value green
 		variant S_0805
 		partcode LED_PAC_S_0805_VAL_green
@@ -1505,7 +1505,7 @@
 	[DEVICE BEGIN]
 		name PWR1
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1518,7 +1518,7 @@
 	[DEVICE BEGIN]
 		name PWR2
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1531,7 +1531,7 @@
 	[DEVICE BEGIN]
 		name PWR4
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1544,7 +1544,7 @@
 	[DEVICE BEGIN]
 		name PWR5
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1557,7 +1557,7 @@
 	[DEVICE BEGIN]
 		name PWR6
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1570,7 +1570,7 @@
 	[DEVICE BEGIN]
 		name PWR7
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -1583,7 +1583,7 @@
 	[DEVICE BEGIN]
 		name R1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		value 1k
 		variant S_0805
 		partcode R_PAC_S_0805_VAL_1k
@@ -1645,7 +1645,7 @@
 	[DEVICE BEGIN]
 		name R2
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		value 100R
 		variant T_0207
 		partcode R_PAC_T_0207_pitch_12mm_VAL_4k7
@@ -1716,7 +1716,7 @@
 	[DEVICE BEGIN]
 		name R3
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		value 1M
 		variant T_0207
 		partcode R_PAC_T_0207_pitch_12mm_VAL_1M
@@ -1788,7 +1788,7 @@
 	[DEVICE BEGIN]
 		name R4
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		variant S_0805
 		[PACKAGE BEGIN]
 			position x  16.0000 y  21.0000 rotation  0.0000000 face  top
@@ -1848,7 +1848,7 @@
 	[DEVICE BEGIN]
 		name R5
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		value 22R
 		variant S_0805
 		partcode R_PAC_S_0805_VAL_1k
@@ -1910,7 +1910,7 @@
 	[DEVICE BEGIN]
 		name T1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/active/transistor/npn.dev
+		model $HOME/git/BEL/ET_component_library/devices/active/transistor/npn.dev
 		value BD136
 		variant T_TO220H
 		[PACKAGE BEGIN]
@@ -1971,7 +1971,7 @@
 	[DEVICE BEGIN]
 		name X1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		[PACKAGE BEGIN]
@@ -2032,7 +2032,7 @@
 	[DEVICE BEGIN]
 		name X2
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		[PACKAGE BEGIN]
@@ -2093,7 +2093,7 @@
 	[DEVICE BEGIN]
 		name X3
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		purpose "SET"
@@ -2155,7 +2155,7 @@
 	[DEVICE BEGIN]
 		name X4
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		purpose "RESET"
@@ -2217,7 +2217,7 @@
 	[DEVICE BEGIN]
 		name X5
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		purpose "HV_P"
@@ -2279,7 +2279,7 @@
 	[DEVICE BEGIN]
 		name X6
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/connectors/X_male_single.dev
 		variant T_male_blade
 		partcode X_PAC_T_male_blade_single
 		purpose "HV_N"
@@ -2399,7 +2399,7 @@
 		[DEVICE BEGIN]
 			name C3
 			position x  39.0000 y  29.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/S_1206.pac
+			model $HOME/git/BEL/ET_component_library/packages/S_1206.pac
 			[PLACEHOLDERS BEGIN]
 				[PLACEHOLDER BEGIN]
 					layer silkscreen
@@ -2424,7 +2424,7 @@
 		[DEVICE BEGIN]
 			name FD1
 			position x  96.0000 y  66.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
+			model $HOME/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
 			[PLACEHOLDERS BEGIN]
 				[PLACEHOLDER BEGIN]
 					layer silkscreen
@@ -2440,7 +2440,7 @@
 		[DEVICE BEGIN]
 			name FD2
 			position x  6.0000 y  3.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
+			model $HOME/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
 			[PLACEHOLDERS BEGIN]
 				[PLACEHOLDER BEGIN]
 					layer silkscreen
@@ -2456,14 +2456,14 @@
 		[DEVICE BEGIN]
 			name MH1
 			position x  95.0000 y  75.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
+			model $HOME/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
 			[PLACEHOLDERS BEGIN]
 			[PLACEHOLDERS END]
 		[DEVICE END]
 		[DEVICE BEGIN]
 			name MH2
 			position x  34.0000 y  8.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
+			model $HOME/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
 			[PLACEHOLDERS BEGIN]
 			[PLACEHOLDERS END]
 		[DEVICE END]
@@ -2945,6 +2945,6 @@
 ----------------------------------------------------------------------------------------------------
 
 -- ====================================================================================================
--- date 2026-11-30T07:55:01
+-- date 2026-11-30T12:03:05
 -- module file end
 

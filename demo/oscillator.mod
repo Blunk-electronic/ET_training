@@ -1,5 +1,5 @@
 -- SYSTEM ET module
--- date 2026-06-05T15:05:16
+-- date 2026-11-30T12:06:21
 -- ====================================================================================================
 
 [META BEGIN]
@@ -612,7 +612,7 @@
 	[DEVICE BEGIN]
 		name C1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/capacitors/C_pol.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/capacitors/C_pol.dev
 		value 10u
 		variant S_1206
 		partcode C_PAC_S_1206_VAL_10u
@@ -674,7 +674,7 @@
 	[DEVICE BEGIN]
 		name C2
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/capacitors/C.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/capacitors/C.dev
 		value 100n
 		variant S_0805
 		partcode C_PAC_S_0805_VAL_100n
@@ -736,7 +736,7 @@
 	[DEVICE BEGIN]
 		name IC1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/active/logic/7400_ext.dev
+		model $HOME/git/BEL/ET_component_library/devices/active/logic/7400_ext.dev
 		value 7400
 		variant D
 		partcode IC_PAC_S_SO14_VAL_7400
@@ -854,7 +854,7 @@
 	[DEVICE BEGIN]
 		name LED1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/active/opto/led-single.dev
+		model $HOME/git/BEL/ET_component_library/devices/active/opto/led-single.dev
 		value green
 		variant S_0805
 		partcode LED_PAC_S_0805_VAL_green
@@ -917,7 +917,7 @@
 	[DEVICE BEGIN]
 		name PWR1
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -930,7 +930,7 @@
 	[DEVICE BEGIN]
 		name PWR2
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -943,7 +943,7 @@
 	[DEVICE BEGIN]
 		name PWR4
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -956,7 +956,7 @@
 	[DEVICE BEGIN]
 		name PWR5
 		appearance VIRTUAL
-		model /home/luno/git/BEL/ET_component_library/devices/supply/gnd.dev
+		model $HOME/git/BEL/ET_component_library/devices/supply/gnd.dev
 		[UNITS BEGIN]
 			[UNIT BEGIN]
 				name 1
@@ -969,7 +969,7 @@
 	[DEVICE BEGIN]
 		name R1
 		appearance PCB
-		model /home/luno/git/BEL/ET_component_library/devices/passive/resistors/R.dev
+		model $HOME/git/BEL/ET_component_library/devices/passive/resistors/R.dev
 		value 1k
 		variant S_0805
 		partcode R_PAC_S_0805_VAL_1k
@@ -1103,7 +1103,7 @@
 		[DEVICE BEGIN]
 			name FD1
 			position x  42.0000 y  27.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
+			model $HOME/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
 			[PLACEHOLDERS BEGIN]
 				[PLACEHOLDER BEGIN]
 					layer silkscreen
@@ -1119,7 +1119,7 @@
 		[DEVICE BEGIN]
 			name FD2
 			position x  21.0000 y  9.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
+			model $HOME/git/BEL/ET_component_library/packages/fiducials/crosshair_4.pac
 			[PLACEHOLDERS BEGIN]
 				[PLACEHOLDER BEGIN]
 					layer silkscreen
@@ -1135,14 +1135,14 @@
 		[DEVICE BEGIN]
 			name MH1
 			position x  34.0000 y  37.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
+			model $HOME/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
 			[PLACEHOLDERS BEGIN]
 			[PLACEHOLDERS END]
 		[DEVICE END]
 		[DEVICE BEGIN]
 			name MH2
 			position x  34.0000 y  8.0000 rotation  0.0000000 face  top
-			model /home/luno/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
+			model $HOME/git/BEL/ET_component_library/packages/holes/mounting_hole_round_4mm.pac
 			[PLACEHOLDERS BEGIN]
 			[PLACEHOLDERS END]
 		[DEVICE END]
@@ -1429,6 +1429,6 @@
 ----------------------------------------------------------------------------------------------------
 
 -- ====================================================================================================
--- date 2026-06-05T15:05:16
+-- date 2026-11-30T12:06:21
 -- module file end
 
