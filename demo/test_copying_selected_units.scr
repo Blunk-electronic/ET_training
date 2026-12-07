@@ -1,0 +1,27 @@
+schematic heater_driver show sheet 2
+
+# USE THE SINGLE-COPY MODE:
+
+# Copy two units of one device:
+schematic heater_driver define group 2 82.5 105 5 38
+schematic heater_driver copy group single 0 40 0
+# The result are two units belonging to a single new device.
+
+# Copy two units of two different devices:
+schematic heater_driver define group 2 82.5 105 45 5
+schematic heater_driver copy group single 0 0 -40
+# The result are two new devices with one unit each.
+
+
+# USE THE MULTIPLE-COPY MODE:
+# The result is the same as with the single-copy mode.
+
+# schematic heater_driver define group 2 82.5 105 5 38
+# schematic heater_driver copy group clipboard 85 107.5
+# schematic heater_driver paste group 2 125 107.5
+# The result are two units belonging to a single new device.
+
+# schematic heater_driver define group 2 82.5 105 45 5
+# schematic heater_driver copy group clipboard 85 107.5
+# schematic heater_driver paste group 2 85 85
+# The result are two new devices with one unit each.
