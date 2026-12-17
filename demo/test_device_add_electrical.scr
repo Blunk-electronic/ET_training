@@ -1,0 +1,3 @@
+# schematic heater_driver add device $HOME/git/BEL/ET_component_library/devices/active/transistor/npn.dev 1 170 100 0 T_TO220H
+
+schematic heater_driver add device ../../ET_component_library/devices/active/transistor/npn.dev 1 170 100 0 T_TO220H

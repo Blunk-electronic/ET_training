@@ -13,3 +13,6 @@
 # Delete two vias at 6/2 catch zone radius 2mm:
 # board heater_driver delete via 6 2 2
 # board heater_driver delete via 6 2 2
+
+
+board heater_driver copy via 18 7 2 relative 2 0
