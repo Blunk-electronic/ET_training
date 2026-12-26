@@ -1,5 +1,5 @@
 -- SYSTEM ET module
--- date 2026-12-17T11:48:14
+-- date 2026-12-24T08:30:01
 -- ====================================================================================================
 
 [META BEGIN]
@@ -2743,8 +2743,100 @@
 			end x  80.0000 y  0.0000
 			layers [3]
 		[LINE END]
+		[LINE BEGIN]
+			start x  96.0000 y  55.0000
+			end x  96.0000 y  52.0000
+			layers [1]
+		[LINE END]
+		[LINE BEGIN]
+			start x  96.0000 y  50.0000
+			end x  96.0000 y  47.0000
+			layers [2]
+		[LINE END]
+		[LINE BEGIN]
+			start x  96.0000 y  45.0000
+			end x  96.0000 y  42.0000
+			layers [3]
+		[LINE END]
+		[LINE BEGIN]
+			start x  96.0000 y  40.0000
+			end x  96.0000 y  37.0000
+			layers [4]
+		[LINE END]
 	[ROUTE_RESTRICT END]
 	[VIA_RESTRICT BEGIN]
+		[ZONE BEGIN]
+			layers [4]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  40.0000
+					end x  97.0000 y  37.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [4]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  40.0000
+					end x  97.0000 y  37.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [3]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  45.0000
+					end x  97.0000 y  42.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [3]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  45.0000
+					end x  97.0000 y  42.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [2]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  50.0000
+					end x  97.0000 y  47.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [2]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  50.0000
+					end x  97.0000 y  47.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [1]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  55.0000
+					end x  97.0000 y  52.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
+		[ZONE BEGIN]
+			layers [1]
+			[CONTOURS BEGIN]
+				[LINE BEGIN]
+					start x  97.0000 y  55.0000
+					end x  97.0000 y  52.0000
+				[LINE END]
+			[CONTOURS END]
+		[ZONE END]
 	[VIA_RESTRICT END]
 	[CONDUCTOR BEGIN]
 		[LINE BEGIN]
@@ -2878,6 +2970,38 @@
 			alignment horizontal left vertical bottom
 			layer 1
 		[TEXT END]
+		[TEXT BEGIN]
+			content "L1"
+			position x  90.0000 y  52.0000 rotation  0.0000000
+			size  3.0000
+			linewidth  0.3000
+			alignment horizontal left vertical bottom
+			layer 1
+		[TEXT END]
+		[TEXT BEGIN]
+			content "L2"
+			position x  90.0000 y  47.0000 rotation  0.0000000
+			size  3.0000
+			linewidth  0.3000
+			alignment horizontal left vertical bottom
+			layer 2
+		[TEXT END]
+		[TEXT BEGIN]
+			content "L3"
+			position x  90.0000 y  42.0000 rotation  0.0000000
+			size  3.0000
+			linewidth  0.3000
+			alignment horizontal left vertical bottom
+			layer 3
+		[TEXT END]
+		[TEXT BEGIN]
+			content "L4"
+			position x  95.0000 y  37.0000 rotation  0.0000000
+			size  3.0000
+			linewidth  0.3000
+			alignment horizontal left vertical bottom
+			layer 4
+		[TEXT END]
 		[PLACEHOLDER BEGIN]
 			meaning MODULE
 			position x  70.0000 y  57.0000 rotation  0.0000000
@@ -2945,6 +3069,6 @@
 ----------------------------------------------------------------------------------------------------
 
 -- ====================================================================================================
--- date 2026-12-17T11:48:14
+-- date 2026-12-24T08:30:01
 -- module file end
 
